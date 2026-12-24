@@ -14,9 +14,8 @@ int main(void)
     else if (op == '-') printf("%g\n", a - b);
     else if (op == '*') printf("%g\n", a * b);
     else if (op == '/' && b != 0) printf("%g\n", a / b);
-    else if (op == '%' && (int)b != 0) printf("%d\n", (int)a % (int)b);
+    else if (op == '%' && b != 0) printf("%d\n", a % b);
     else printf("Cannot calculate that\n");
-
     return 0;
 }
 
